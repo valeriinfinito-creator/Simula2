@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow Pro</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<!-- CONTROLES INVISIBLES -->
+<input type="radio" name="view" id="dashboard" checked>
+<input type="radio" name="view" id="tasks">
+<input type="radio" name="view" id="stats">
+<input type="radio" name="view" id="settings">
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>TaskFlow</h2>
+    <label for="dashboard">Dashboard</label>
+    <label for="tasks">Tasks</label>
+    <label for="stats">Stats</label>
+    <label for="settings">Settings</label>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="content">
+
+    <section class="view dashboard">
+      <h1>Welcome back </h1>
+      <div class="cards">
+        <article>Active Tasks</article>
+        <article>Completed</article>
+        <article>Pending</article>
+      </div>
+    </section>
+
+    <section class="view tasks">
+      <h1>Tasks</h1>
+      <table>
+        <tr><th>Task</th><th>Status</th></tr>
+        <tr><td>Landing Page</td><td>Done</td></tr>
+        <tr><td>Dashboard</td><td>In Progress</td></tr>
+      </table>
+    </section>
+
+    <section class="view stats">
+      <h1>Statistics</h1>
+      <p>Productivity overview</p>
+      <div class="bars">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+    </section>
+
+    <section class="view settings">
+      <h1>Settings</h1>
+      <form>
+        <label>Name</label>
+        <input type="text">
+        <label>Email</label>
+        <input type="email">
+        <button>Save</button>
+      </form>
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>

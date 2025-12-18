@@ -1,0 +1,111 @@
+:root {
+  --primary: #6c63ff;
+  --bg: #f4f6fc;
+  --dark: #1f1f2e;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+/* LAYOUT GRID */
+.layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: var(--dark);
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar label {
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.sidebar label:hover {
+  background: var(--primary);
+}
+
+/* MAIN CONTENT */
+.content {
+  padding: 30px;
+}
+
+.view {
+  display: none;
+}
+
+/* RADIO CONTROL */
+#dashboard:checked ~ .layout .dashboard,
+#tasks:checked ~ .layout .tasks,
+#stats:checked ~ .layout .stats,
+#settings:checked ~ .layout .settings {
+  display: block;
+}
+
+/* DASHBOARD CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.cards article {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td, th {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+/* FORM */
+form {
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, button {
+  padding: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
